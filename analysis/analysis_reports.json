@@ -93385,5 +93385,152 @@
             }
         },
         "summary_message": null
+    },
+    {
+        "report_timestamp_utc": "2026-11-29T10:43:27.365839+00:00",
+        "hot_topics": [
+            {
+                "ngram": "happy thanksgiving",
+                "mentions": 10,
+                "change": "NEW"
+            },
+            {
+                "ngram": "per sec",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "playing gta",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "studied",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "gta",
+                "mentions": 26,
+                "change": "90.4x"
+            },
+            {
+                "ngram": "thanksgiving",
+                "mentions": 40,
+                "change": "69.5x"
+            },
+            {
+                "ngram": "black friday",
+                "mentions": 5,
+                "change": "34.8x"
+            },
+            {
+                "ngram": "turkey",
+                "mentions": 5,
+                "change": "34.8x"
+            },
+            {
+                "ngram": "thanksgiving break",
+                "mentions": 4,
+                "change": "27.8x"
+            },
+            {
+                "ngram": "might new",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "rest day",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "sunrise reaping",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "even start",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "could possibly",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "pipeline",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "salmon",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "ham",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "struggles",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "frustrating",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "demanding",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "sludge",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "neighbour",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "incident",
+                "mentions": 3,
+                "change": "20.9x"
+            },
+            {
+                "ngram": "deadline",
+                "mentions": 5,
+                "change": "17.4x"
+            },
+            {
+                "ngram": "finals",
+                "mentions": 5,
+                "change": "17.4x"
+            }
+        ],
+        "sentiment_analysis": {
+            "average_score": 0.04797877758913413,
+            "positive_percent": 34.73684210526316,
+            "negative_percent": 26.24787775891341,
+            "neutral_percent": 39.015280135823424,
+            "most_positive_example": {
+                "text": "HAPPY WOOZI DAY love you wooahae mwah mwah thanks for being born!!!",
+                "user": "prickles",
+                "score": 0.9657
+            },
+            "most_negative_example": {
+                "text": "i hate winter i hate winter i hate winter i hate winter i hate winter i hate winter i hate winter i hate winter",
+                "user": "fimvie",
+                "score": -0.9843
+            }
+        },
+        "summary_message": null
     }
 ]
