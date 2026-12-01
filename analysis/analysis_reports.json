@@ -93826,5 +93826,152 @@
             }
         },
         "summary_message": null
+    },
+    {
+        "report_timestamp_utc": "2026-12-01T04:51:21.651759+00:00",
+        "hot_topics": [
+            {
+                "ngram": "happy thanksgiving",
+                "mentions": 10,
+                "change": "NEW"
+            },
+            {
+                "ngram": "playing gta",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "muscles",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "gta",
+                "mentions": 26,
+                "change": "89.3x"
+            },
+            {
+                "ngram": "thanksgiving",
+                "mentions": 42,
+                "change": "72.2x"
+            },
+            {
+                "ngram": "black friday",
+                "mentions": 5,
+                "change": "34.4x"
+            },
+            {
+                "ngram": "turkey",
+                "mentions": 5,
+                "change": "34.4x"
+            },
+            {
+                "ngram": "thanksgiving break",
+                "mentions": 4,
+                "change": "27.5x"
+            },
+            {
+                "ngram": "per sec",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "sunrise reaping",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "even start",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "love boyfriend",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "could possibly",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "ham",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "deals",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "frustrating",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "pad",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "demanding",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "spoiled",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "sludge",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "neighbour",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "maple",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "ghosts",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "studied",
+                "mentions": 3,
+                "change": "20.6x"
+            },
+            {
+                "ngram": "spine",
+                "mentions": 3,
+                "change": "20.6x"
+            }
+        ],
+        "sentiment_analysis": {
+            "average_score": 0.04619150721718698,
+            "positive_percent": 34.57536085934878,
+            "negative_percent": 26.41826116146358,
+            "neutral_percent": 39.00637797918765,
+            "most_positive_example": {
+                "text": "bought multiple dream items, I'm so fucking happy I love osomatsu I love karamatsu I fucking love choukeimatsu",
+                "user": "ctrl64",
+                "score": 0.9702
+            },
+            "most_negative_example": {
+                "text": "i hate winter i hate winter i hate winter i hate winter i hate winter i hate winter i hate winter i hate winter",
+                "user": "fimvie",
+                "score": -0.9843
+            }
+        },
+        "summary_message": null
     }
 ]
