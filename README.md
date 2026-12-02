@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-01 19:36 UTC*
+*Last Updated: 2026-12-02 12:34 UTC*
 
 ### Sentiment Analysis
 - **Overall Mood Score**: `0.049` 
-- **Distribution**: 34.5% Positive, 39.4% Neutral, 26.1% Negative
+- **Distribution**: 34.3% Positive, 39.4% Neutral, 26.3% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `happy thanksgiving` | 10 |
-| 2 | - | `playing gta` | 4 |
-| 3 | NEW | `happy december` | 4 |
-| 4 | DOWN 1 | `muscles` | 4 |
-| 5 | NEW | `pulls` | 4 |
-| 6 | DOWN 2 | `gta` | 27 |
-| 7 | DOWN 2 | `thanksgiving` | 42 |
-| 8 | DOWN 2 | `black friday` | 5 |
-| 9 | DOWN 2 | `turkey` | 5 |
-| 10 | DOWN 2 | `thanksgiving break` | 4 |
-| 11 | DOWN 2 | `per sec` | 3 |
-| 12 | DOWN 1 | `even start` | 3 |
-| 13 | DOWN 1 | `love boyfriend` | 3 |
-| 14 | DOWN 1 | `could possibly` | 3 |
-| 15 | - | `deals` | 3 |
-| 16 | - | `frustrating` | 3 |
-| 17 | - | `pad` | 3 |
-| 18 | - | `demanding` | 3 |
-| 19 | - | `spoiled` | 3 |
-| 20 | - | `sludge` | 3 |
-| 21 | - | `neighbour` | 3 |
-| 22 | - | `maple` | 3 |
-| 23 | - | `ghosts` | 3 |
-| 24 | - | `studied` | 3 |
-| 25 | - | `spine` | 3 |
+| 2 | UP 1 | `happy december` | 6 |
+| 3 | DOWN 1 | `playing gta` | 4 |
+| 4 | NEW | `mark` | 4 |
+| 5 | NEW | `advent` | 4 |
+| 6 | - | `gta` | 27 |
+| 7 | - | `thanksgiving` | 41 |
+| 8 | UP 1 | `turkey` | 5 |
+| 9 | UP 1 | `thanksgiving break` | 4 |
+| 10 | NEW | `stop listening` | 4 |
+| 11 | UP 2 | `love boyfriend` | 3 |
+| 12 | UP 2 | `could possibly` | 3 |
+| 13 | DOWN 9 | `muscles` | 3 |
+| 14 | UP 3 | `pad` | 3 |
+| 15 | UP 3 | `demanding` | 3 |
+| 16 | UP 3 | `spoiled` | 3 |
+| 17 | UP 3 | `sludge` | 3 |
+| 18 | UP 3 | `neighbour` | 3 |
+| 19 | DOWN 14 | `pulls` | 3 |
+| 20 | UP 2 | `maple` | 3 |
+| 21 | UP 2 | `ghosts` | 3 |
+| 22 | UP 2 | `studied` | 3 |
+| 23 | UP 2 | `spine` | 3 |
+| 24 | NEW | `incident` | 3 |
+| 25 | NEW | `stable` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
