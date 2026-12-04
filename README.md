@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-03 16:45 UTC*
+*Last Updated: 2026-12-04 03:22 UTC*
 
 ### Sentiment Analysis
 - **Overall Mood Score**: `0.051` 
-- **Distribution**: 34.6% Positive, 38.9% Neutral, 26.4% Negative
+- **Distribution**: 34.3% Positive, 39.5% Neutral, 26.2% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `happy thanksgiving` | 10 |
-| 2 | - | `happy december` | 6 |
-| 3 | UP 2 | `spotify wrapped` | 5 |
-| 4 | DOWN 1 | `advent` | 5 |
-| 5 | DOWN 1 | `playing gta` | 4 |
-| 6 | NEW | `christmas tree` | 4 |
-| 7 | DOWN 1 | `thanksgiving` | 39 |
-| 8 | UP 1 | `wrapped` | 11 |
-| 9 | DOWN 1 | `turkey` | 5 |
-| 10 | - | `thanksgiving break` | 4 |
-| 11 | - | `stop listening` | 4 |
-| 12 | - | `soon maybe` | 3 |
-| 13 | - | `love boyfriend` | 3 |
-| 14 | - | `could possibly` | 3 |
-| 15 | NEW | `like take` | 3 |
-| 16 | NEW | `period cramps` | 3 |
-| 17 | DOWN 1 | `demanding` | 3 |
-| 18 | DOWN 1 | `mark` | 3 |
-| 19 | - | `vale` | 3 |
-| 20 | - | `sludge` | 3 |
-| 21 | - | `neighbour` | 3 |
-| 22 | - | `pulls` | 3 |
-| 23 | - | `maple` | 3 |
-| 24 | - | `ghosts` | 3 |
-| 25 | - | `studied` | 3 |
+| 2 | UP 1 | `spotify wrapped` | 7 |
+| 3 | DOWN 1 | `happy december` | 6 |
+| 4 | - | `advent` | 6 |
+| 5 | - | `playing gta` | 4 |
+| 6 | - | `christmas tree` | 4 |
+| 7 | UP 1 | `wrapped` | 13 |
+| 8 | UP 1 | `turkey` | 5 |
+| 9 | DOWN 2 | `thanksgiving` | 38 |
+| 10 | NEW | `finals week` | 4 |
+| 11 | DOWN 1 | `thanksgiving break` | 4 |
+| 12 | DOWN 1 | `stop listening` | 4 |
+| 13 | UP 9 | `pulls` | 4 |
+| 14 | NEW | `recap` | 4 |
+| 15 | DOWN 3 | `soon maybe` | 3 |
+| 16 | NEW | `someone like` | 3 |
+| 17 | DOWN 4 | `love boyfriend` | 3 |
+| 18 | DOWN 4 | `could possibly` | 3 |
+| 19 | DOWN 4 | `like take` | 3 |
+| 20 | DOWN 4 | `period cramps` | 3 |
+| 21 | DOWN 2 | `vale` | 3 |
+| 22 | DOWN 1 | `neighbour` | 3 |
+| 23 | NEW | `aah` | 3 |
+| 24 | DOWN 1 | `maple` | 3 |
+| 25 | DOWN 1 | `ghosts` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
