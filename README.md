@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-04 03:22 UTC*
+*Last Updated: 2026-12-04 22:06 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.051` 
-- **Distribution**: 34.3% Positive, 39.5% Neutral, 26.2% Negative
+- **Overall Mood Score**: `0.052` 
+- **Distribution**: 34.4% Positive, 39.5% Neutral, 26.1% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `happy thanksgiving` | 10 |
-| 2 | UP 1 | `spotify wrapped` | 7 |
-| 3 | DOWN 1 | `happy december` | 6 |
-| 4 | - | `advent` | 6 |
+| 2 | UP 2 | `advent` | 8 |
+| 3 | DOWN 1 | `spotify wrapped` | 7 |
+| 4 | DOWN 1 | `happy december` | 6 |
 | 5 | - | `playing gta` | 4 |
 | 6 | - | `christmas tree` | 4 |
-| 7 | UP 1 | `wrapped` | 13 |
-| 8 | UP 1 | `turkey` | 5 |
-| 9 | DOWN 2 | `thanksgiving` | 38 |
-| 10 | NEW | `finals week` | 4 |
-| 11 | DOWN 1 | `thanksgiving break` | 4 |
-| 12 | DOWN 1 | `stop listening` | 4 |
-| 13 | UP 9 | `pulls` | 4 |
-| 14 | NEW | `recap` | 4 |
-| 15 | DOWN 3 | `soon maybe` | 3 |
-| 16 | NEW | `someone like` | 3 |
-| 17 | DOWN 4 | `love boyfriend` | 3 |
-| 18 | DOWN 4 | `could possibly` | 3 |
-| 19 | DOWN 4 | `like take` | 3 |
-| 20 | DOWN 4 | `period cramps` | 3 |
-| 21 | DOWN 2 | `vale` | 3 |
-| 22 | DOWN 1 | `neighbour` | 3 |
-| 23 | NEW | `aah` | 3 |
-| 24 | DOWN 1 | `maple` | 3 |
-| 25 | DOWN 1 | `ghosts` | 3 |
+| 7 | - | `wrapped` | 13 |
+| 8 | - | `turkey` | 5 |
+| 9 | - | `thanksgiving` | 37 |
+| 10 | - | `finals week` | 4 |
+| 11 | - | `thanksgiving break` | 4 |
+| 12 | UP 5 | `love boyfriend` | 4 |
+| 13 | DOWN 1 | `stop listening` | 4 |
+| 14 | DOWN 1 | `pulls` | 4 |
+| 15 | DOWN 1 | `recap` | 4 |
+| 16 | DOWN 1 | `soon maybe` | 3 |
+| 17 | DOWN 1 | `someone like` | 3 |
+| 18 | - | `could possibly` | 3 |
+| 19 | - | `like take` | 3 |
+| 20 | - | `period cramps` | 3 |
+| 21 | UP 3 | `maple` | 3 |
+| 22 | UP 3 | `ghosts` | 3 |
+| 23 | NEW | `studied` | 3 |
+| 24 | NEW | `spine` | 3 |
+| 25 | NEW | `tarde` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
