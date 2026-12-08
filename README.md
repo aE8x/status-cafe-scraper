@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-07 11:50 UTC*
+*Last Updated: 2026-12-08 03:42 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.050` 
-- **Distribution**: 33.8% Positive, 39.8% Neutral, 26.3% Negative
+- **Overall Mood Score**: `0.054` 
+- **Distribution**: 33.9% Positive, 40.2% Neutral, 25.9% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `happy thanksgiving` | 10 |
-| 2 | - | `advent` | 9 |
-| 3 | - | `spotify wrapped` | 7 |
-| 4 | - | `happy december` | 6 |
-| 5 | - | `rayman legends retold` | 4 |
-| 6 | - | `christmas tree` | 4 |
+| 2 | UP 1 | `spotify wrapped` | 7 |
+| 3 | UP 1 | `happy december` | 6 |
+| 4 | UP 1 | `rayman legends retold` | 4 |
+| 5 | UP 1 | `christmas tree` | 4 |
+| 6 | DOWN 4 | `advent` | 8 |
 | 7 | - | `wrapped` | 14 |
 | 8 | - | `recap` | 5 |
 | 9 | - | `turkey` | 5 |
-| 10 | UP 1 | `stop listening` | 4 |
-| 11 | UP 1 | `thanksgiving` | 36 |
-| 12 | UP 2 | `could possibly` | 3 |
-| 13 | UP 2 | `like take` | 3 |
-| 14 | UP 2 | `kick ass` | 3 |
-| 15 | UP 2 | `period cramps` | 3 |
-| 16 | UP 6 | `fits` | 3 |
-| 17 | UP 6 | `dec` | 3 |
-| 18 | UP 6 | `lfg` | 3 |
-| 19 | UP 6 | `incident` | 3 |
-| 20 | NEW | `protect` | 3 |
-| 21 | NEW | `stable` | 3 |
-| 22 | NEW | `dieron` | 3 |
-| 23 | NEW | `yogurt` | 3 |
-| 24 | NEW | `global` | 3 |
-| 25 | NEW | `december` | 23 |
+| 10 | UP 3 | `like take` | 3 |
+| 11 | NEW | `cold today` | 3 |
+| 12 | UP 2 | `kick ass` | 3 |
+| 13 | UP 2 | `period cramps` | 3 |
+| 14 | UP 2 | `fits` | 3 |
+| 15 | UP 2 | `dec` | 3 |
+| 16 | UP 2 | `lfg` | 3 |
+| 17 | UP 2 | `incident` | 3 |
+| 18 | UP 2 | `protect` | 3 |
+| 19 | UP 2 | `stable` | 3 |
+| 20 | NEW | `coat` | 3 |
+| 21 | UP 1 | `dieron` | 3 |
+| 22 | UP 1 | `yogurt` | 3 |
+| 23 | UP 1 | `global` | 3 |
+| 24 | DOWN 13 | `thanksgiving` | 35 |
+| 25 | - | `december` | 23 |
 
 <!-- END_ANALYSIS_SECTION -->
 
