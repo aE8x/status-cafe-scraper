@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-08 03:42 UTC*
+*Last Updated: 2026-12-08 13:29 UTC*
 
 ### Sentiment Analysis
 - **Overall Mood Score**: `0.054` 
-- **Distribution**: 33.9% Positive, 40.2% Neutral, 25.9% Negative
+- **Distribution**: 34.0% Positive, 39.9% Neutral, 26.1% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `happy thanksgiving` | 10 |
-| 2 | UP 1 | `spotify wrapped` | 7 |
-| 3 | UP 1 | `happy december` | 6 |
-| 4 | UP 1 | `rayman legends retold` | 4 |
-| 5 | UP 1 | `christmas tree` | 4 |
-| 6 | DOWN 4 | `advent` | 8 |
-| 7 | - | `wrapped` | 14 |
-| 8 | - | `recap` | 5 |
-| 9 | - | `turkey` | 5 |
-| 10 | UP 3 | `like take` | 3 |
-| 11 | NEW | `cold today` | 3 |
-| 12 | UP 2 | `kick ass` | 3 |
-| 13 | UP 2 | `period cramps` | 3 |
-| 14 | UP 2 | `fits` | 3 |
-| 15 | UP 2 | `dec` | 3 |
-| 16 | UP 2 | `lfg` | 3 |
-| 17 | UP 2 | `incident` | 3 |
-| 18 | UP 2 | `protect` | 3 |
-| 19 | UP 2 | `stable` | 3 |
-| 20 | NEW | `coat` | 3 |
-| 21 | UP 1 | `dieron` | 3 |
-| 22 | UP 1 | `yogurt` | 3 |
-| 23 | UP 1 | `global` | 3 |
-| 24 | DOWN 13 | `thanksgiving` | 35 |
-| 25 | - | `december` | 23 |
+| 2 | - | `spotify wrapped` | 7 |
+| 3 | - | `happy december` | 6 |
+| 4 | - | `rayman legends retold` | 4 |
+| 5 | - | `christmas tree` | 4 |
+| 6 | - | `advent` | 8 |
+| 7 | - | `wrapped` | 15 |
+| 8 | UP 1 | `turkey` | 5 |
+| 9 | UP 11 | `coat` | 4 |
+| 10 | - | `like take` | 3 |
+| 11 | - | `cold today` | 3 |
+| 12 | - | `kick ass` | 3 |
+| 13 | - | `period cramps` | 3 |
+| 14 | NEW | `jun maeda` | 3 |
+| 15 | UP 1 | `lfg` | 3 |
+| 16 | UP 1 | `incident` | 3 |
+| 17 | NEW | `worker` | 3 |
+| 18 | - | `protect` | 3 |
+| 19 | - | `stable` | 3 |
+| 20 | UP 1 | `dieron` | 3 |
+| 21 | UP 1 | `yogurt` | 3 |
+| 22 | UP 1 | `global` | 3 |
+| 23 | UP 1 | `thanksgiving` | 33 |
+| 24 | UP 1 | `december` | 23 |
+| 25 | NEW | `new years` | 4 |
 
 <!-- END_ANALYSIS_SECTION -->
 
