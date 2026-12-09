@@ -8,11 +8,11 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-08 13:29 UTC*
+*Last Updated: 2026-12-09 00:53 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.054` 
-- **Distribution**: 34.0% Positive, 39.9% Neutral, 26.1% Negative
+- **Overall Mood Score**: `0.051` 
+- **Distribution**: 33.8% Positive, 39.6% Neutral, 26.6% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
@@ -24,24 +24,24 @@ This page displays the latest automated trend and sentiment analysis from [statu
 | 5 | - | `christmas tree` | 4 |
 | 6 | - | `advent` | 8 |
 | 7 | - | `wrapped` | 15 |
-| 8 | UP 1 | `turkey` | 5 |
-| 9 | UP 11 | `coat` | 4 |
-| 10 | - | `like take` | 3 |
-| 11 | - | `cold today` | 3 |
-| 12 | - | `kick ass` | 3 |
-| 13 | - | `period cramps` | 3 |
-| 14 | NEW | `jun maeda` | 3 |
-| 15 | UP 1 | `lfg` | 3 |
-| 16 | UP 1 | `incident` | 3 |
-| 17 | NEW | `worker` | 3 |
-| 18 | - | `protect` | 3 |
-| 19 | - | `stable` | 3 |
-| 20 | UP 1 | `dieron` | 3 |
-| 21 | UP 1 | `yogurt` | 3 |
-| 22 | UP 1 | `global` | 3 |
-| 23 | UP 1 | `thanksgiving` | 33 |
-| 24 | UP 1 | `december` | 23 |
-| 25 | NEW | `new years` | 4 |
+| 8 | - | `turkey` | 5 |
+| 9 | - | `coat` | 4 |
+| 10 | NEW | `jun` | 4 |
+| 11 | DOWN 1 | `like take` | 3 |
+| 12 | DOWN 1 | `cold today` | 3 |
+| 13 | DOWN 1 | `kick ass` | 3 |
+| 14 | NEW | `kinda hate` | 3 |
+| 15 | DOWN 2 | `period cramps` | 3 |
+| 16 | DOWN 2 | `jun maeda` | 3 |
+| 17 | DOWN 2 | `lfg` | 3 |
+| 18 | DOWN 2 | `incident` | 3 |
+| 19 | DOWN 1 | `protect` | 3 |
+| 20 | NEW | `chills` | 3 |
+| 21 | DOWN 2 | `stable` | 3 |
+| 22 | DOWN 2 | `dieron` | 3 |
+| 23 | DOWN 2 | `yogurt` | 3 |
+| 24 | DOWN 2 | `global` | 3 |
+| 25 | NEW | `finals week` | 5 |
 
 <!-- END_ANALYSIS_SECTION -->
 
