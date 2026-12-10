@@ -8,11 +8,11 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-09 15:08 UTC*
+*Last Updated: 2026-12-10 05:09 UTC*
 
 ### Sentiment Analysis
 - **Overall Mood Score**: `0.051` 
-- **Distribution**: 33.9% Positive, 39.3% Neutral, 26.8% Negative
+- **Distribution**: 33.7% Positive, 39.4% Neutral, 26.9% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
@@ -22,26 +22,26 @@ This page displays the latest automated trend and sentiment analysis from [statu
 | 3 | - | `happy december` | 6 |
 | 4 | - | `rayman legends retold` | 4 |
 | 5 | - | `christmas tree` | 4 |
-| 6 | - | `advent` | 8 |
-| 7 | - | `wrapped` | 15 |
-| 8 | UP 1 | `coat` | 4 |
-| 9 | UP 1 | `jun` | 4 |
-| 10 | UP 1 | `like take` | 3 |
-| 11 | UP 1 | `cold today` | 3 |
-| 12 | UP 1 | `kick ass` | 3 |
-| 13 | UP 1 | `kinda hate` | 3 |
-| 14 | UP 1 | `period cramps` | 3 |
-| 15 | UP 1 | `jun maeda` | 3 |
-| 16 | UP 3 | `protect` | 3 |
-| 17 | UP 3 | `chills` | 3 |
-| 18 | UP 4 | `dieron` | 3 |
-| 19 | UP 4 | `yogurt` | 3 |
-| 20 | UP 4 | `global` | 3 |
-| 21 | NEW | `december` | 25 |
-| 22 | UP 3 | `finals week` | 5 |
-| 23 | NEW | `presents` | 5 |
-| 24 | NEW | `finals` | 14 |
-| 25 | DOWN 17 | `turkey` | 4 |
+| 6 | NEW | `insta` | 4 |
+| 7 | DOWN 1 | `advent` | 8 |
+| 8 | DOWN 1 | `wrapped` | 15 |
+| 9 | DOWN 1 | `coat` | 4 |
+| 10 | UP 10 | `global` | 4 |
+| 11 | DOWN 2 | `jun` | 4 |
+| 12 | DOWN 2 | `like take` | 3 |
+| 13 | DOWN 2 | `cold today` | 3 |
+| 14 | DOWN 2 | `kick ass` | 3 |
+| 15 | DOWN 2 | `kinda hate` | 3 |
+| 16 | DOWN 2 | `period cramps` | 3 |
+| 17 | DOWN 2 | `jun maeda` | 3 |
+| 18 | DOWN 1 | `chills` | 3 |
+| 19 | DOWN 1 | `dieron` | 3 |
+| 20 | DOWN 1 | `yogurt` | 3 |
+| 21 | UP 3 | `finals` | 16 |
+| 22 | DOWN 1 | `december` | 25 |
+| 23 | DOWN 1 | `finals week` | 5 |
+| 24 | NEW | `workin` | 5 |
+| 25 | DOWN 2 | `presents` | 5 |
 
 <!-- END_ANALYSIS_SECTION -->
 
