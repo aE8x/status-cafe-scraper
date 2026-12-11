@@ -96619,5 +96619,152 @@
             }
         },
         "summary_message": null
+    },
+    {
+        "report_timestamp_utc": "2026-12-11T18:26:13.629915+00:00",
+        "hot_topics": [
+            {
+                "ngram": "new ace attorney",
+                "mentions": 7,
+                "change": "NEW"
+            },
+            {
+                "ngram": "spotify wrapped",
+                "mentions": 7,
+                "change": "NEW"
+            },
+            {
+                "ngram": "happy december",
+                "mentions": 6,
+                "change": "NEW"
+            },
+            {
+                "ngram": "rayman legends retold",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "ace attorney real",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "insta",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "wrapped",
+                "mentions": 16,
+                "change": "51.4x"
+            },
+            {
+                "ngram": "advent",
+                "mentions": 8,
+                "change": "51.4x"
+            },
+            {
+                "ngram": "global",
+                "mentions": 4,
+                "change": "25.7x"
+            },
+            {
+                "ngram": "jun",
+                "mentions": 4,
+                "change": "25.7x"
+            },
+            {
+                "ngram": "finals",
+                "mentions": 18,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "presents",
+                "mentions": 6,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "christmas tree",
+                "mentions": 3,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "live life",
+                "mentions": 3,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "south park",
+                "mentions": 3,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "kick ass",
+                "mentions": 3,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "kinda hate",
+                "mentions": 3,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "period cramps",
+                "mentions": 3,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "por fin",
+                "mentions": 3,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "jun maeda",
+                "mentions": 3,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "technology",
+                "mentions": 3,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "dieron",
+                "mentions": 3,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "yogurt",
+                "mentions": 3,
+                "change": "19.3x"
+            },
+            {
+                "ngram": "finals week",
+                "mentions": 5,
+                "change": "16.1x"
+            },
+            {
+                "ngram": "game awards",
+                "mentions": 5,
+                "change": "16.1x"
+            }
+        ],
+        "sentiment_analysis": {
+            "average_score": 0.044589406914050105,
+            "positive_percent": 33.1430383761497,
+            "negative_percent": 26.990168093878847,
+            "neutral_percent": 39.86679352997145,
+            "most_positive_example": {
+                "text": "bought multiple dream items, I'm so fucking happy I love osomatsu I love karamatsu I fucking love choukeimatsu",
+                "user": "ctrl64",
+                "score": 0.9702
+            },
+            "most_negative_example": {
+                "text": "men can be ugly. do u hear me like... men GET TO BE ugly. i don't want men nice or dead. i want to be able to be ugly MYSELF. Let Me In",
+                "user": "uppy",
+                "score": -0.9515
+            }
+        },
+        "summary_message": null
     }
 ]
