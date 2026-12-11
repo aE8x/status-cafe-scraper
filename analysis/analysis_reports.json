@@ -96472,5 +96472,152 @@
             }
         },
         "summary_message": null
+    },
+    {
+        "report_timestamp_utc": "2026-12-11T07:13:26.461376+00:00",
+        "hot_topics": [
+            {
+                "ngram": "spotify wrapped",
+                "mentions": 7,
+                "change": "NEW"
+            },
+            {
+                "ngram": "new ace attorney",
+                "mentions": 6,
+                "change": "NEW"
+            },
+            {
+                "ngram": "happy december",
+                "mentions": 6,
+                "change": "NEW"
+            },
+            {
+                "ngram": "rayman legends retold",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "insta",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "wrapped",
+                "mentions": 16,
+                "change": "51.8x"
+            },
+            {
+                "ngram": "advent",
+                "mentions": 8,
+                "change": "51.8x"
+            },
+            {
+                "ngram": "global",
+                "mentions": 4,
+                "change": "25.9x"
+            },
+            {
+                "ngram": "jun",
+                "mentions": 4,
+                "change": "25.9x"
+            },
+            {
+                "ngram": "cold today",
+                "mentions": 3,
+                "change": "19.4x"
+            },
+            {
+                "ngram": "christmas tree",
+                "mentions": 3,
+                "change": "19.4x"
+            },
+            {
+                "ngram": "kick ass",
+                "mentions": 3,
+                "change": "19.4x"
+            },
+            {
+                "ngram": "kinda hate",
+                "mentions": 3,
+                "change": "19.4x"
+            },
+            {
+                "ngram": "period cramps",
+                "mentions": 3,
+                "change": "19.4x"
+            },
+            {
+                "ngram": "jun maeda",
+                "mentions": 3,
+                "change": "19.4x"
+            },
+            {
+                "ngram": "technology",
+                "mentions": 3,
+                "change": "19.4x"
+            },
+            {
+                "ngram": "dieron",
+                "mentions": 3,
+                "change": "19.4x"
+            },
+            {
+                "ngram": "yogurt",
+                "mentions": 3,
+                "change": "19.4x"
+            },
+            {
+                "ngram": "finals",
+                "mentions": 17,
+                "change": "18.4x"
+            },
+            {
+                "ngram": "december",
+                "mentions": 25,
+                "change": "16.2x"
+            },
+            {
+                "ngram": "finals week",
+                "mentions": 5,
+                "change": "16.2x"
+            },
+            {
+                "ngram": "workin",
+                "mentions": 5,
+                "change": "16.2x"
+            },
+            {
+                "ngram": "presents",
+                "mentions": 5,
+                "change": "16.2x"
+            },
+            {
+                "ngram": "really work",
+                "mentions": 4,
+                "change": "13.0x"
+            },
+            {
+                "ngram": "winter break",
+                "mentions": 4,
+                "change": "13.0x"
+            }
+        ],
+        "sentiment_analysis": {
+            "average_score": 0.0429107062959412,
+            "positive_percent": 32.91786513263023,
+            "negative_percent": 27.22914669223394,
+            "neutral_percent": 39.85298817513583,
+            "most_positive_example": {
+                "text": "bought multiple dream items, I'm so fucking happy I love osomatsu I love karamatsu I fucking love choukeimatsu",
+                "user": "ctrl64",
+                "score": 0.9702
+            },
+            "most_negative_example": {
+                "text": "i hate winter i hate winter i hate winter i hate winter i hate winter i hate winter i hate winter i hate winter",
+                "user": "fimvie",
+                "score": -0.9843
+            }
+        },
+        "summary_message": null
     }
 ]
