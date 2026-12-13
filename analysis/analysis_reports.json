@@ -97207,5 +97207,152 @@
             }
         },
         "summary_message": null
+    },
+    {
+        "report_timestamp_utc": "2026-12-13T16:17:18.977534+00:00",
+        "hot_topics": [
+            {
+                "ngram": "new ace attorney",
+                "mentions": 8,
+                "change": "NEW"
+            },
+            {
+                "ngram": "spotify wrapped",
+                "mentions": 7,
+                "change": "NEW"
+            },
+            {
+                "ngram": "happy december",
+                "mentions": 7,
+                "change": "NEW"
+            },
+            {
+                "ngram": "advent calendar",
+                "mentions": 6,
+                "change": "NEW"
+            },
+            {
+                "ngram": "ace attorney real",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "insta",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "advent",
+                "mentions": 11,
+                "change": "69.9x"
+            },
+            {
+                "ngram": "wrapped",
+                "mentions": 16,
+                "change": "50.8x"
+            },
+            {
+                "ngram": "christmas shopping",
+                "mentions": 4,
+                "change": "25.4x"
+            },
+            {
+                "ngram": "global",
+                "mentions": 4,
+                "change": "25.4x"
+            },
+            {
+                "ngram": "jun",
+                "mentions": 4,
+                "change": "25.4x"
+            },
+            {
+                "ngram": "vpn",
+                "mentions": 4,
+                "change": "25.4x"
+            },
+            {
+                "ngram": "finals week",
+                "mentions": 7,
+                "change": "22.2x"
+            },
+            {
+                "ngram": "finals",
+                "mentions": 21,
+                "change": "19.1x"
+            },
+            {
+                "ngram": "rayman legends retold",
+                "mentions": 3,
+                "change": "19.1x"
+            },
+            {
+                "ngram": "kick ass",
+                "mentions": 3,
+                "change": "19.1x"
+            },
+            {
+                "ngram": "kinda hate",
+                "mentions": 3,
+                "change": "19.1x"
+            },
+            {
+                "ngram": "period cramps",
+                "mentions": 3,
+                "change": "19.1x"
+            },
+            {
+                "ngram": "drawing much",
+                "mentions": 3,
+                "change": "19.1x"
+            },
+            {
+                "ngram": "pretty fun",
+                "mentions": 3,
+                "change": "19.1x"
+            },
+            {
+                "ngram": "por fin",
+                "mentions": 3,
+                "change": "19.1x"
+            },
+            {
+                "ngram": "jun maeda",
+                "mentions": 3,
+                "change": "19.1x"
+            },
+            {
+                "ngram": "petit planet",
+                "mentions": 3,
+                "change": "19.1x"
+            },
+            {
+                "ngram": "yogurt",
+                "mentions": 3,
+                "change": "19.1x"
+            },
+            {
+                "ngram": "december",
+                "mentions": 27,
+                "change": "17.2x"
+            }
+        ],
+        "sentiment_analysis": {
+            "average_score": 0.049049669707455175,
+            "positive_percent": 33.78420887071406,
+            "negative_percent": 26.643598615916954,
+            "neutral_percent": 39.57219251336899,
+            "most_positive_example": {
+                "text": "I love life!! love hanging out with my friends, love playing games like roblox and secondlife, love christmas lights. fun fun fun hehehe",
+                "user": "town-of-robloxia",
+                "score": 0.9879
+            },
+            "most_negative_example": {
+                "text": "men can be ugly. do u hear me like... men GET TO BE ugly. i don't want men nice or dead. i want to be able to be ugly MYSELF. Let Me In",
+                "user": "uppy",
+                "score": -0.9515
+            }
+        },
+        "summary_message": null
     }
 ]
