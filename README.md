@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-16 07:05 UTC*
+*Last Updated: 2026-12-16 13:37 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.047` 
-- **Distribution**: 33.8% Positive, 39.5% Neutral, 26.6% Negative
+- **Overall Mood Score**: `0.046` 
+- **Distribution**: 33.8% Positive, 39.5% Neutral, 26.7% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `new ace attorney` | 8 |
 | 2 | - | `ace attorney real` | 4 |
-| 3 | NEW | `christmas presents` | 4 |
-| 4 | DOWN 1 | `drunken` | 4 |
-| 5 | DOWN 1 | `insta` | 4 |
-| 6 | DOWN 1 | `primary` | 4 |
-| 7 | DOWN 1 | `advent calendar` | 6 |
-| 8 | DOWN 1 | `spotify wrapped` | 6 |
-| 9 | DOWN 1 | `period cramps` | 5 |
-| 10 | DOWN 1 | `game awards` | 5 |
-| 11 | - | `winter break` | 8 |
-| 12 | - | `christmas shopping` | 4 |
-| 13 | - | `physical media` | 4 |
-| 14 | - | `petit planet` | 4 |
-| 15 | - | `global` | 4 |
-| 16 | - | `goddess` | 4 |
-| 17 | - | `jun` | 4 |
-| 18 | - | `vpn` | 4 |
-| 19 | - | `advent` | 11 |
-| 20 | - | `wrapped` | 14 |
-| 21 | - | `yay yay yay` | 3 |
-| 22 | NEW | `spider man` | 3 |
-| 23 | DOWN 1 | `drawing much` | 3 |
-| 24 | DOWN 1 | `pretty fun` | 3 |
-| 25 | DOWN 1 | `por fin` | 3 |
+| 3 | - | `christmas presents` | 4 |
+| 4 | - | `drunken` | 4 |
+| 5 | - | `insta` | 4 |
+| 6 | - | `primary` | 4 |
+| 7 | UP 1 | `spotify wrapped` | 6 |
+| 8 | UP 1 | `period cramps` | 5 |
+| 9 | UP 1 | `game awards` | 5 |
+| 10 | UP 1 | `winter break` | 8 |
+| 11 | UP 1 | `christmas shopping` | 4 |
+| 12 | UP 1 | `physical media` | 4 |
+| 13 | UP 1 | `petit planet` | 4 |
+| 14 | UP 1 | `global` | 4 |
+| 15 | UP 1 | `goddess` | 4 |
+| 16 | UP 1 | `jun` | 4 |
+| 17 | UP 1 | `vpn` | 4 |
+| 18 | UP 2 | `wrapped` | 14 |
+| 19 | UP 2 | `yay yay yay` | 3 |
+| 20 | UP 2 | `spider man` | 3 |
+| 21 | UP 2 | `drawing much` | 3 |
+| 22 | UP 2 | `pretty fun` | 3 |
+| 23 | UP 2 | `por fin` | 3 |
+| 24 | NEW | `jun maeda` | 3 |
+| 25 | NEW | `doors` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
