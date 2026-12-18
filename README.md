@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-17 19:12 UTC*
+*Last Updated: 2026-12-18 08:32 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.041` 
-- **Distribution**: 33.6% Positive, 39.4% Neutral, 27.0% Negative
+- **Overall Mood Score**: `0.039` 
+- **Distribution**: 33.6% Positive, 38.9% Neutral, 27.4% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `new ace attorney` | 8 |
 | 2 | - | `ace attorney real` | 4 |
-| 3 | - | `christmas presents` | 4 |
-| 4 | NEW | `christmas break` | 4 |
-| 5 | DOWN 1 | `buenas noches` | 4 |
-| 6 | - | `nima` | 4 |
+| 3 | NEW | `christmas week away` | 4 |
+| 4 | DOWN 1 | `christmas presents` | 4 |
+| 5 | DOWN 1 | `christmas break` | 4 |
+| 6 | DOWN 1 | `buenas noches` | 4 |
 | 7 | - | `insta` | 4 |
 | 8 | - | `primary` | 4 |
 | 9 | - | `anna archive` | 8 |
-| 10 | - | `game awards` | 5 |
-| 11 | - | `petit planet` | 5 |
-| 12 | - | `winter break` | 9 |
-| 13 | - | `christmas shopping` | 4 |
-| 14 | - | `physical media` | 4 |
-| 15 | UP 7 | `por fin` | 4 |
-| 16 | DOWN 1 | `goddess` | 4 |
-| 17 | DOWN 1 | `jun` | 4 |
-| 18 | DOWN 1 | `vpn` | 4 |
-| 19 | DOWN 1 | `yay yay yay` | 3 |
-| 20 | - | `drawing much` | 3 |
-| 21 | - | `pretty fun` | 3 |
-| 22 | UP 1 | `jun maeda` | 3 |
-| 23 | UP 2 | `uterus` | 3 |
-| 24 | NEW | `gtavi` | 3 |
-| 25 | NEW | `perfection` | 3 |
+| 10 | UP 2 | `winter break` | 10 |
+| 11 | DOWN 1 | `game awards` | 5 |
+| 12 | DOWN 1 | `petit planet` | 5 |
+| 13 | UP 1 | `physical media` | 4 |
+| 14 | UP 1 | `por fin` | 4 |
+| 15 | UP 1 | `goddess` | 4 |
+| 16 | UP 1 | `jun` | 4 |
+| 17 | UP 1 | `vpn` | 4 |
+| 18 | UP 3 | `pretty fun` | 3 |
+| 19 | UP 3 | `jun maeda` | 3 |
+| 20 | UP 3 | `uterus` | 3 |
+| 21 | UP 3 | `gtavi` | 3 |
+| 22 | UP 3 | `perfection` | 3 |
+| 23 | NEW | `fork` | 3 |
+| 24 | NEW | `drunken` | 3 |
+| 25 | NEW | `doomsday` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
