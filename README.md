@@ -8,36 +8,36 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-19 08:12 UTC*
+*Last Updated: 2026-12-19 18:40 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.042` 
-- **Distribution**: 33.7% Positive, 39.1% Neutral, 27.2% Negative
+- **Overall Mood Score**: `0.043` 
+- **Distribution**: 33.8% Positive, 39.1% Neutral, 27.1% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `new ace attorney` | 8 |
-| 2 | UP 1 | `christmas week away` | 6 |
-| 3 | NEW | `believe guys christmas` | 5 |
-| 4 | DOWN 2 | `ace attorney real` | 4 |
-| 5 | DOWN 1 | `christmas break` | 4 |
-| 6 | DOWN 1 | `buenas noches` | 4 |
-| 7 | DOWN 1 | `por fin` | 4 |
+| 2 | - | `christmas week away` | 6 |
+| 3 | - | `believe guys christmas` | 5 |
+| 4 | - | `ace attorney real` | 4 |
+| 5 | - | `christmas break` | 4 |
+| 6 | - | `buenas noches` | 4 |
+| 7 | - | `por fin` | 4 |
 | 8 | - | `annas` | 4 |
-| 9 | UP 1 | `winter break` | 17 |
-| 10 | DOWN 1 | `anna archive` | 8 |
-| 11 | UP 6 | `doomsday` | 7 |
-| 12 | DOWN 1 | `game awards` | 5 |
-| 13 | DOWN 1 | `petit planet` | 5 |
-| 14 | DOWN 1 | `physical media` | 4 |
-| 15 | DOWN 1 | `goddess` | 4 |
-| 16 | DOWN 1 | `jun` | 4 |
-| 17 | DOWN 1 | `vpn` | 4 |
+| 9 | - | `winter break` | 17 |
+| 10 | - | `anna archive` | 8 |
+| 11 | - | `doomsday` | 7 |
+| 12 | UP 1 | `petit planet` | 6 |
+| 13 | DOWN 1 | `game awards` | 5 |
+| 14 | - | `physical media` | 4 |
+| 15 | - | `goddess` | 4 |
+| 16 | - | `jun` | 4 |
+| 17 | - | `vpn` | 4 |
 | 18 | - | `jun maeda` | 3 |
 | 19 | - | `christmas presents` | 3 |
-| 20 | NEW | `toxic yuri` | 3 |
-| 21 | DOWN 14 | `primary` | 3 |
+| 20 | NEW | `merry christmas` | 3 |
+| 21 | DOWN 1 | `toxic yuri` | 3 |
 | 22 | - | `insta` | 3 |
 | 23 | - | `perfection` | 3 |
 | 24 | - | `fork` | 3 |
