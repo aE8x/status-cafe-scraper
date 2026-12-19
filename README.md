@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-18 19:09 UTC*
+*Last Updated: 2026-12-19 08:12 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.041` 
-- **Distribution**: 33.7% Positive, 38.9% Neutral, 27.4% Negative
+- **Overall Mood Score**: `0.042` 
+- **Distribution**: 33.7% Positive, 39.1% Neutral, 27.2% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `new ace attorney` | 8 |
-| 2 | - | `ace attorney real` | 4 |
-| 3 | - | `christmas week away` | 4 |
-| 4 | UP 1 | `christmas break` | 4 |
-| 5 | UP 1 | `buenas noches` | 4 |
-| 6 | UP 8 | `por fin` | 4 |
-| 7 | UP 1 | `primary` | 4 |
-| 8 | NEW | `annas` | 4 |
-| 9 | - | `anna archive` | 8 |
-| 10 | - | `winter break` | 11 |
-| 11 | - | `game awards` | 5 |
-| 12 | - | `petit planet` | 5 |
-| 13 | - | `physical media` | 4 |
-| 14 | UP 1 | `goddess` | 4 |
-| 15 | UP 1 | `jun` | 4 |
-| 16 | UP 1 | `vpn` | 4 |
-| 17 | UP 8 | `doomsday` | 4 |
-| 18 | UP 1 | `jun maeda` | 3 |
-| 19 | DOWN 15 | `christmas presents` | 3 |
-| 20 | - | `uterus` | 3 |
-| 21 | - | `gtavi` | 3 |
-| 22 | DOWN 15 | `insta` | 3 |
-| 23 | DOWN 1 | `perfection` | 3 |
-| 24 | DOWN 1 | `fork` | 3 |
-| 25 | DOWN 1 | `drunken` | 3 |
+| 2 | UP 1 | `christmas week away` | 6 |
+| 3 | NEW | `believe guys christmas` | 5 |
+| 4 | DOWN 2 | `ace attorney real` | 4 |
+| 5 | DOWN 1 | `christmas break` | 4 |
+| 6 | DOWN 1 | `buenas noches` | 4 |
+| 7 | DOWN 1 | `por fin` | 4 |
+| 8 | - | `annas` | 4 |
+| 9 | UP 1 | `winter break` | 17 |
+| 10 | DOWN 1 | `anna archive` | 8 |
+| 11 | UP 6 | `doomsday` | 7 |
+| 12 | DOWN 1 | `game awards` | 5 |
+| 13 | DOWN 1 | `petit planet` | 5 |
+| 14 | DOWN 1 | `physical media` | 4 |
+| 15 | DOWN 1 | `goddess` | 4 |
+| 16 | DOWN 1 | `jun` | 4 |
+| 17 | DOWN 1 | `vpn` | 4 |
+| 18 | - | `jun maeda` | 3 |
+| 19 | - | `christmas presents` | 3 |
+| 20 | NEW | `toxic yuri` | 3 |
+| 21 | DOWN 14 | `primary` | 3 |
+| 22 | - | `insta` | 3 |
+| 23 | - | `perfection` | 3 |
+| 24 | - | `fork` | 3 |
+| 25 | - | `drunken` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
