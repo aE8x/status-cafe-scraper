@@ -8,11 +8,11 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-19 18:40 UTC*
+*Last Updated: 2026-12-20 08:29 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.043` 
-- **Distribution**: 33.8% Positive, 39.1% Neutral, 27.1% Negative
+- **Overall Mood Score**: `0.044` 
+- **Distribution**: 33.8% Positive, 39.2% Neutral, 27.0% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
@@ -25,23 +25,23 @@ This page displays the latest automated trend and sentiment analysis from [statu
 | 6 | - | `buenas noches` | 4 |
 | 7 | - | `por fin` | 4 |
 | 8 | - | `annas` | 4 |
-| 9 | - | `winter break` | 17 |
+| 9 | - | `winter break` | 18 |
 | 10 | - | `anna archive` | 8 |
 | 11 | - | `doomsday` | 7 |
-| 12 | UP 1 | `petit planet` | 6 |
-| 13 | DOWN 1 | `game awards` | 5 |
-| 14 | - | `physical media` | 4 |
+| 12 | - | `petit planet` | 6 |
+| 13 | - | `game awards` | 5 |
+| 14 | NEW | `christmas party` | 4 |
 | 15 | - | `goddess` | 4 |
 | 16 | - | `jun` | 4 |
-| 17 | - | `vpn` | 4 |
-| 18 | - | `jun maeda` | 3 |
-| 19 | - | `christmas presents` | 3 |
-| 20 | NEW | `merry christmas` | 3 |
-| 21 | DOWN 1 | `toxic yuri` | 3 |
-| 22 | - | `insta` | 3 |
-| 23 | - | `perfection` | 3 |
-| 24 | - | `fork` | 3 |
-| 25 | - | `drunken` | 3 |
+| 17 | NEW | `attacks` | 4 |
+| 18 | DOWN 1 | `vpn` | 4 |
+| 19 | NEW | `like might` | 3 |
+| 20 | DOWN 2 | `jun maeda` | 3 |
+| 21 | DOWN 2 | `christmas presents` | 3 |
+| 22 | DOWN 2 | `merry christmas` | 3 |
+| 23 | DOWN 2 | `toxic yuri` | 3 |
+| 24 | DOWN 2 | `insta` | 3 |
+| 25 | NEW | `hidup` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
