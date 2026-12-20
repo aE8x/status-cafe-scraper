@@ -8,11 +8,11 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-20 08:29 UTC*
+*Last Updated: 2026-12-20 18:42 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.044` 
-- **Distribution**: 33.8% Positive, 39.2% Neutral, 27.0% Negative
+- **Overall Mood Score**: `0.043` 
+- **Distribution**: 33.7% Positive, 39.1% Neutral, 27.2% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
@@ -21,27 +21,27 @@ This page displays the latest automated trend and sentiment analysis from [statu
 | 2 | - | `christmas week away` | 6 |
 | 3 | - | `believe guys christmas` | 5 |
 | 4 | - | `ace attorney real` | 4 |
-| 5 | - | `christmas break` | 4 |
-| 6 | - | `buenas noches` | 4 |
-| 7 | - | `por fin` | 4 |
-| 8 | - | `annas` | 4 |
-| 9 | - | `winter break` | 18 |
-| 10 | - | `anna archive` | 8 |
-| 11 | - | `doomsday` | 7 |
-| 12 | - | `petit planet` | 6 |
-| 13 | - | `game awards` | 5 |
-| 14 | NEW | `christmas party` | 4 |
-| 15 | - | `goddess` | 4 |
-| 16 | - | `jun` | 4 |
-| 17 | NEW | `attacks` | 4 |
-| 18 | DOWN 1 | `vpn` | 4 |
-| 19 | NEW | `like might` | 3 |
-| 20 | DOWN 2 | `jun maeda` | 3 |
-| 21 | DOWN 2 | `christmas presents` | 3 |
-| 22 | DOWN 2 | `merry christmas` | 3 |
-| 23 | DOWN 2 | `toxic yuri` | 3 |
-| 24 | DOWN 2 | `insta` | 3 |
-| 25 | NEW | `hidup` | 3 |
+| 5 | UP 1 | `buenas noches` | 4 |
+| 6 | UP 1 | `por fin` | 4 |
+| 7 | UP 1 | `annas` | 4 |
+| 8 | UP 1 | `winter break` | 18 |
+| 9 | UP 1 | `anna archive` | 8 |
+| 10 | UP 1 | `doomsday` | 8 |
+| 11 | UP 1 | `petit planet` | 6 |
+| 12 | UP 1 | `game awards` | 5 |
+| 13 | UP 1 | `christmas party` | 4 |
+| 14 | UP 1 | `goddess` | 4 |
+| 15 | UP 1 | `jun` | 4 |
+| 16 | UP 1 | `attacks` | 4 |
+| 17 | UP 1 | `vpn` | 4 |
+| 18 | UP 1 | `like might` | 3 |
+| 19 | UP 1 | `jun maeda` | 3 |
+| 20 | NEW | `never ever` | 3 |
+| 21 | - | `christmas presents` | 3 |
+| 22 | - | `merry christmas` | 3 |
+| 23 | DOWN 18 | `christmas break` | 3 |
+| 24 | DOWN 1 | `toxic yuri` | 3 |
+| 25 | DOWN 1 | `insta` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
