@@ -8,11 +8,11 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-21 09:17 UTC*
+*Last Updated: 2026-12-21 22:11 UTC*
 
 ### Sentiment Analysis
 - **Overall Mood Score**: `0.046` 
-- **Distribution**: 34.3% Positive, 38.7% Neutral, 27.0% Negative
+- **Distribution**: 34.5% Positive, 38.4% Neutral, 27.1% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
@@ -21,27 +21,27 @@ This page displays the latest automated trend and sentiment analysis from [statu
 | 2 | - | `christmas week away` | 6 |
 | 3 | - | `believe guys christmas` | 5 |
 | 4 | - | `ace attorney real` | 4 |
-| 5 | NEW | `rip anna archive` | 4 |
-| 6 | - | `por fin` | 4 |
-| 7 | - | `annas` | 4 |
-| 8 | UP 1 | `anna archive` | 10 |
-| 9 | UP 1 | `doomsday` | 8 |
-| 10 | UP 1 | `petit planet` | 7 |
-| 11 | DOWN 3 | `winter break` | 17 |
-| 12 | - | `game awards` | 5 |
-| 13 | UP 9 | `merry christmas` | 4 |
-| 14 | DOWN 1 | `christmas party` | 4 |
-| 15 | DOWN 1 | `goddess` | 4 |
-| 16 | DOWN 1 | `jun` | 4 |
-| 17 | DOWN 1 | `attacks` | 4 |
-| 18 | DOWN 1 | `vpn` | 4 |
-| 19 | DOWN 1 | `like might` | 3 |
-| 20 | DOWN 1 | `jun maeda` | 3 |
-| 21 | DOWN 1 | `never ever` | 3 |
-| 22 | DOWN 17 | `buenas noches` | 3 |
-| 23 | DOWN 2 | `christmas presents` | 3 |
-| 24 | NEW | `holiday season` | 3 |
-| 25 | DOWN 2 | `christmas break` | 3 |
+| 5 | - | `rip anna archive` | 4 |
+| 6 | UP 1 | `annas` | 4 |
+| 7 | UP 1 | `anna archive` | 10 |
+| 8 | UP 1 | `doomsday` | 9 |
+| 9 | UP 1 | `petit planet` | 7 |
+| 10 | UP 1 | `winter break` | 17 |
+| 11 | UP 1 | `game awards` | 5 |
+| 12 | UP 1 | `merry christmas` | 4 |
+| 13 | UP 11 | `holiday season` | 4 |
+| 14 | - | `christmas party` | 4 |
+| 15 | UP 1 | `jun` | 4 |
+| 16 | UP 1 | `attacks` | 4 |
+| 17 | UP 1 | `vpn` | 4 |
+| 18 | UP 1 | `like might` | 3 |
+| 19 | UP 1 | `jun maeda` | 3 |
+| 20 | UP 1 | `never ever` | 3 |
+| 21 | UP 1 | `buenas noches` | 3 |
+| 22 | UP 1 | `christmas presents` | 3 |
+| 23 | NEW | `like even` | 3 |
+| 24 | UP 1 | `christmas break` | 3 |
+| 25 | NEW | `toxic yuri` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
