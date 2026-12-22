@@ -8,11 +8,11 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-21 22:11 UTC*
+*Last Updated: 2026-12-22 09:16 UTC*
 
 ### Sentiment Analysis
 - **Overall Mood Score**: `0.046` 
-- **Distribution**: 34.5% Positive, 38.4% Neutral, 27.1% Negative
+- **Distribution**: 34.7% Positive, 38.1% Neutral, 27.2% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
@@ -22,26 +22,26 @@ This page displays the latest automated trend and sentiment analysis from [statu
 | 3 | - | `believe guys christmas` | 5 |
 | 4 | - | `ace attorney real` | 4 |
 | 5 | - | `rip anna archive` | 4 |
-| 6 | UP 1 | `annas` | 4 |
-| 7 | UP 1 | `anna archive` | 10 |
-| 8 | UP 1 | `doomsday` | 9 |
-| 9 | UP 1 | `petit planet` | 7 |
-| 10 | UP 1 | `winter break` | 17 |
-| 11 | UP 1 | `game awards` | 5 |
-| 12 | UP 1 | `merry christmas` | 4 |
-| 13 | UP 11 | `holiday season` | 4 |
-| 14 | - | `christmas party` | 4 |
-| 15 | UP 1 | `jun` | 4 |
-| 16 | UP 1 | `attacks` | 4 |
-| 17 | UP 1 | `vpn` | 4 |
-| 18 | UP 1 | `like might` | 3 |
-| 19 | UP 1 | `jun maeda` | 3 |
-| 20 | UP 1 | `never ever` | 3 |
-| 21 | UP 1 | `buenas noches` | 3 |
-| 22 | UP 1 | `christmas presents` | 3 |
-| 23 | NEW | `like even` | 3 |
-| 24 | UP 1 | `christmas break` | 3 |
-| 25 | NEW | `toxic yuri` | 3 |
+| 6 | - | `annas` | 4 |
+| 7 | - | `anna archive` | 10 |
+| 8 | - | `doomsday` | 9 |
+| 9 | - | `petit planet` | 7 |
+| 10 | - | `winter break` | 19 |
+| 11 | - | `game awards` | 5 |
+| 12 | - | `merry christmas` | 4 |
+| 13 | - | `holiday season` | 4 |
+| 14 | UP 10 | `christmas break` | 4 |
+| 15 | DOWN 1 | `christmas party` | 4 |
+| 16 | DOWN 1 | `jun` | 4 |
+| 17 | DOWN 1 | `attacks` | 4 |
+| 18 | DOWN 1 | `vpn` | 4 |
+| 19 | - | `jun maeda` | 3 |
+| 20 | - | `never ever` | 3 |
+| 21 | UP 1 | `christmas presents` | 3 |
+| 22 | UP 1 | `like even` | 3 |
+| 23 | UP 2 | `toxic yuri` | 3 |
+| 24 | NEW | `drunken` | 3 |
+| 25 | NEW | `boyfy` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
