@@ -8,11 +8,11 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-22 09:16 UTC*
+*Last Updated: 2026-12-22 20:30 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.046` 
-- **Distribution**: 34.7% Positive, 38.1% Neutral, 27.2% Negative
+- **Overall Mood Score**: `0.050` 
+- **Distribution**: 35.0% Positive, 38.4% Neutral, 26.7% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
@@ -30,18 +30,18 @@ This page displays the latest automated trend and sentiment analysis from [statu
 | 11 | - | `game awards` | 5 |
 | 12 | - | `merry christmas` | 4 |
 | 13 | - | `holiday season` | 4 |
-| 14 | UP 10 | `christmas break` | 4 |
-| 15 | DOWN 1 | `christmas party` | 4 |
-| 16 | DOWN 1 | `jun` | 4 |
-| 17 | DOWN 1 | `attacks` | 4 |
-| 18 | DOWN 1 | `vpn` | 4 |
-| 19 | - | `jun maeda` | 3 |
-| 20 | - | `never ever` | 3 |
-| 21 | UP 1 | `christmas presents` | 3 |
-| 22 | UP 1 | `like even` | 3 |
-| 23 | UP 2 | `toxic yuri` | 3 |
-| 24 | NEW | `drunken` | 3 |
-| 25 | NEW | `boyfy` | 3 |
+| 14 | - | `christmas break` | 4 |
+| 15 | - | `christmas party` | 4 |
+| 16 | UP 1 | `attacks` | 4 |
+| 17 | UP 1 | `vpn` | 4 |
+| 18 | UP 4 | `like even` | 3 |
+| 19 | UP 4 | `toxic yuri` | 3 |
+| 20 | UP 4 | `drunken` | 3 |
+| 21 | NEW | `natal` | 3 |
+| 22 | UP 3 | `boyfy` | 3 |
+| 23 | NEW | `affection` | 3 |
+| 24 | NEW | `clutch` | 3 |
+| 25 | NEW | `nima` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
