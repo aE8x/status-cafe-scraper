@@ -100147,5 +100147,152 @@
             }
         },
         "summary_message": null
+    },
+    {
+        "report_timestamp_utc": "2026-12-23T08:56:51.478937+00:00",
+        "hot_topics": [
+            {
+                "ngram": "new ace attorney",
+                "mentions": 8,
+                "change": "NEW"
+            },
+            {
+                "ngram": "christmas week",
+                "mentions": 8,
+                "change": "NEW"
+            },
+            {
+                "ngram": "christmas week away",
+                "mentions": 6,
+                "change": "NEW"
+            },
+            {
+                "ngram": "believe guys christmas",
+                "mentions": 5,
+                "change": "NEW"
+            },
+            {
+                "ngram": "ace attorney real",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "rip anna archive",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "annas",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "anna archive",
+                "mentions": 10,
+                "change": "66.4x"
+            },
+            {
+                "ngram": "doomsday",
+                "mentions": 9,
+                "change": "59.8x"
+            },
+            {
+                "ngram": "petit planet",
+                "mentions": 7,
+                "change": "46.5x"
+            },
+            {
+                "ngram": "game awards",
+                "mentions": 5,
+                "change": "33.2x"
+            },
+            {
+                "ngram": "merry christmas",
+                "mentions": 5,
+                "change": "33.2x"
+            },
+            {
+                "ngram": "winter break",
+                "mentions": 18,
+                "change": "29.9x"
+            },
+            {
+                "ngram": "holiday season",
+                "mentions": 4,
+                "change": "26.6x"
+            },
+            {
+                "ngram": "christmas break",
+                "mentions": 4,
+                "change": "26.6x"
+            },
+            {
+                "ngram": "christmas party",
+                "mentions": 4,
+                "change": "26.6x"
+            },
+            {
+                "ngram": "vpn",
+                "mentions": 4,
+                "change": "26.6x"
+            },
+            {
+                "ngram": "like even",
+                "mentions": 3,
+                "change": "19.9x"
+            },
+            {
+                "ngram": "toxic yuri",
+                "mentions": 3,
+                "change": "19.9x"
+            },
+            {
+                "ngram": "natal",
+                "mentions": 3,
+                "change": "19.9x"
+            },
+            {
+                "ngram": "viendo",
+                "mentions": 3,
+                "change": "19.9x"
+            },
+            {
+                "ngram": "surrounded",
+                "mentions": 3,
+                "change": "19.9x"
+            },
+            {
+                "ngram": "boyfy",
+                "mentions": 3,
+                "change": "19.9x"
+            },
+            {
+                "ngram": "affection",
+                "mentions": 3,
+                "change": "19.9x"
+            },
+            {
+                "ngram": "clutch",
+                "mentions": 3,
+                "change": "19.9x"
+            }
+        ],
+        "sentiment_analysis": {
+            "average_score": 0.05397291666666667,
+            "positive_percent": 35.11904761904761,
+            "negative_percent": 26.190476190476193,
+            "neutral_percent": 38.69047619047619,
+            "most_positive_example": {
+                "text": "I love life!! love hanging out with my friends, love playing games like roblox and secondlife, love christmas lights. fun fun fun hehehe",
+                "user": "town-of-robloxia",
+                "score": 0.9879
+            },
+            "most_negative_example": {
+                "text": "I'm evil for being envious. I'm evil. I'm evil. I'm evil. I'm evil",
+                "user": "wolfsbane",
+                "score": -0.9779
+            }
+        },
+        "summary_message": null
     }
 ]

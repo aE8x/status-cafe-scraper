@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-22 20:30 UTC*
+*Last Updated: 2026-12-23 08:56 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.050` 
-- **Distribution**: 35.0% Positive, 38.4% Neutral, 26.7% Negative
+- **Overall Mood Score**: `0.054` 
+- **Distribution**: 35.1% Positive, 38.7% Neutral, 26.2% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `new ace attorney` | 8 |
-| 2 | - | `christmas week away` | 6 |
-| 3 | - | `believe guys christmas` | 5 |
-| 4 | - | `ace attorney real` | 4 |
-| 5 | - | `rip anna archive` | 4 |
-| 6 | - | `annas` | 4 |
-| 7 | - | `anna archive` | 10 |
-| 8 | - | `doomsday` | 9 |
-| 9 | - | `petit planet` | 7 |
-| 10 | - | `winter break` | 19 |
+| 2 | NEW | `christmas week` | 8 |
+| 3 | DOWN 1 | `christmas week away` | 6 |
+| 4 | DOWN 1 | `believe guys christmas` | 5 |
+| 5 | DOWN 1 | `ace attorney real` | 4 |
+| 6 | DOWN 1 | `rip anna archive` | 4 |
+| 7 | DOWN 1 | `annas` | 4 |
+| 8 | DOWN 1 | `anna archive` | 10 |
+| 9 | DOWN 1 | `doomsday` | 9 |
+| 10 | DOWN 1 | `petit planet` | 7 |
 | 11 | - | `game awards` | 5 |
-| 12 | - | `merry christmas` | 4 |
-| 13 | - | `holiday season` | 4 |
-| 14 | - | `christmas break` | 4 |
-| 15 | - | `christmas party` | 4 |
-| 16 | UP 1 | `attacks` | 4 |
-| 17 | UP 1 | `vpn` | 4 |
-| 18 | UP 4 | `like even` | 3 |
-| 19 | UP 4 | `toxic yuri` | 3 |
-| 20 | UP 4 | `drunken` | 3 |
-| 21 | NEW | `natal` | 3 |
-| 22 | UP 3 | `boyfy` | 3 |
-| 23 | NEW | `affection` | 3 |
-| 24 | NEW | `clutch` | 3 |
-| 25 | NEW | `nima` | 3 |
+| 12 | - | `merry christmas` | 5 |
+| 13 | DOWN 3 | `winter break` | 18 |
+| 14 | DOWN 1 | `holiday season` | 4 |
+| 15 | DOWN 1 | `christmas break` | 4 |
+| 16 | DOWN 1 | `christmas party` | 4 |
+| 17 | - | `vpn` | 4 |
+| 18 | - | `like even` | 3 |
+| 19 | - | `toxic yuri` | 3 |
+| 20 | UP 1 | `natal` | 3 |
+| 21 | NEW | `viendo` | 3 |
+| 22 | NEW | `surrounded` | 3 |
+| 23 | DOWN 1 | `boyfy` | 3 |
+| 24 | DOWN 1 | `affection` | 3 |
+| 25 | DOWN 1 | `clutch` | 3 |
 
 <!-- END_ANALYSIS_SECTION -->
 
