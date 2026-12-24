@@ -100588,5 +100588,152 @@
             }
         },
         "summary_message": null
+    },
+    {
+        "report_timestamp_utc": "2026-12-24T20:07:57.584128+00:00",
+        "hot_topics": [
+            {
+                "ngram": "christmas eve",
+                "mentions": 16,
+                "change": "NEW"
+            },
+            {
+                "ngram": "new ace attorney",
+                "mentions": 8,
+                "change": "NEW"
+            },
+            {
+                "ngram": "merry christmas everyone",
+                "mentions": 8,
+                "change": "NEW"
+            },
+            {
+                "ngram": "christmas week",
+                "mentions": 8,
+                "change": "NEW"
+            },
+            {
+                "ngram": "christmas week away",
+                "mentions": 6,
+                "change": "NEW"
+            },
+            {
+                "ngram": "believe guys christmas",
+                "mentions": 5,
+                "change": "NEW"
+            },
+            {
+                "ngram": "merry christmas eve",
+                "mentions": 5,
+                "change": "NEW"
+            },
+            {
+                "ngram": "almost christmas",
+                "mentions": 5,
+                "change": "NEW"
+            },
+            {
+                "ngram": "ace attorney real",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "rip anna archive",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "christmas happy holidays",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "happy christmas",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "annas",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "merry christmas",
+                "mentions": 28,
+                "change": "183.1x"
+            },
+            {
+                "ngram": "anna archive",
+                "mentions": 12,
+                "change": "78.5x"
+            },
+            {
+                "ngram": "merry",
+                "mentions": 43,
+                "change": "46.9x"
+            },
+            {
+                "ngram": "petit planet",
+                "mentions": 7,
+                "change": "45.8x"
+            },
+            {
+                "ngram": "game awards",
+                "mentions": 5,
+                "change": "32.7x"
+            },
+            {
+                "ngram": "happy holidays",
+                "mentions": 14,
+                "change": "30.5x"
+            },
+            {
+                "ngram": "winter break",
+                "mentions": 20,
+                "change": "26.2x"
+            },
+            {
+                "ngram": "doomsday",
+                "mentions": 8,
+                "change": "26.2x"
+            },
+            {
+                "ngram": "holiday season",
+                "mentions": 4,
+                "change": "26.2x"
+            },
+            {
+                "ngram": "christmas break",
+                "mentions": 4,
+                "change": "26.2x"
+            },
+            {
+                "ngram": "christmas party",
+                "mentions": 4,
+                "change": "26.2x"
+            },
+            {
+                "ngram": "surrounded",
+                "mentions": 4,
+                "change": "26.2x"
+            }
+        ],
+        "sentiment_analysis": {
+            "average_score": 0.06592923327895596,
+            "positive_percent": 36.182707993474715,
+            "negative_percent": 25.481239804241433,
+            "neutral_percent": 38.33605220228385,
+            "most_positive_example": {
+                "text": "I love life!! love hanging out with my friends, love playing games like roblox and secondlife, love christmas lights. fun fun fun hehehe",
+                "user": "town-of-robloxia",
+                "score": 0.9879
+            },
+            "most_negative_example": {
+                "text": "I'm evil for being envious. I'm evil. I'm evil. I'm evil. I'm evil",
+                "user": "wolfsbane",
+                "score": -0.9779
+            }
+        },
+        "summary_message": null
     }
 ]

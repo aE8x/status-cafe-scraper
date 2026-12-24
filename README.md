@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-24 09:02 UTC*
+*Last Updated: 2026-12-24 20:07 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.057` 
-- **Distribution**: 35.5% Positive, 38.5% Neutral, 26.0% Negative
+- **Overall Mood Score**: `0.066` 
+- **Distribution**: 36.2% Positive, 38.3% Neutral, 25.5% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
-| 1 | - | `new ace attorney` | 8 |
-| 2 | - | `christmas week` | 8 |
-| 3 | - | `christmas week away` | 6 |
-| 4 | NEW | `christmas eve` | 6 |
-| 5 | DOWN 1 | `believe guys christmas` | 5 |
-| 6 | DOWN 1 | `ace attorney real` | 4 |
-| 7 | DOWN 1 | `rip anna archive` | 4 |
-| 8 | NEW | `almost christmas` | 4 |
-| 9 | DOWN 2 | `annas` | 4 |
-| 10 | DOWN 2 | `anna archive` | 11 |
-| 11 | DOWN 2 | `doomsday` | 9 |
-| 12 | UP 1 | `merry christmas` | 7 |
-| 13 | DOWN 3 | `petit planet` | 7 |
-| 14 | DOWN 3 | `winter break` | 20 |
-| 15 | DOWN 3 | `game awards` | 5 |
-| 16 | DOWN 2 | `holiday season` | 4 |
-| 17 | DOWN 2 | `christmas break` | 4 |
-| 18 | DOWN 2 | `christmas party` | 4 |
-| 19 | UP 2 | `surrounded` | 4 |
-| 20 | DOWN 3 | `ace attorney` | 18 |
-| 21 | DOWN 3 | `like even` | 3 |
-| 22 | DOWN 3 | `toxic yuri` | 3 |
-| 23 | DOWN 3 | `viendo` | 3 |
-| 24 | DOWN 2 | `boyfy` | 3 |
-| 25 | DOWN 2 | `affection` | 3 |
+| 1 | UP 3 | `christmas eve` | 16 |
+| 2 | DOWN 1 | `new ace attorney` | 8 |
+| 3 | NEW | `merry christmas everyone` | 8 |
+| 4 | DOWN 2 | `christmas week` | 8 |
+| 5 | DOWN 2 | `christmas week away` | 6 |
+| 6 | DOWN 1 | `believe guys christmas` | 5 |
+| 7 | NEW | `merry christmas eve` | 5 |
+| 8 | - | `almost christmas` | 5 |
+| 9 | DOWN 3 | `ace attorney real` | 4 |
+| 10 | DOWN 3 | `rip anna archive` | 4 |
+| 11 | NEW | `christmas happy holidays` | 4 |
+| 12 | NEW | `happy christmas` | 4 |
+| 13 | DOWN 4 | `annas` | 4 |
+| 14 | DOWN 2 | `merry christmas` | 28 |
+| 15 | DOWN 5 | `anna archive` | 12 |
+| 16 | NEW | `merry` | 43 |
+| 17 | DOWN 4 | `petit planet` | 7 |
+| 18 | DOWN 3 | `game awards` | 5 |
+| 19 | NEW | `happy holidays` | 14 |
+| 20 | DOWN 6 | `winter break` | 20 |
+| 21 | DOWN 10 | `doomsday` | 8 |
+| 22 | DOWN 6 | `holiday season` | 4 |
+| 23 | DOWN 6 | `christmas break` | 4 |
+| 24 | DOWN 6 | `christmas party` | 4 |
+| 25 | DOWN 6 | `surrounded` | 4 |
 
 <!-- END_ANALYSIS_SECTION -->
 
