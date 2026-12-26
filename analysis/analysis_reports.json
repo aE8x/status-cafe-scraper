@@ -101029,5 +101029,152 @@
             }
         },
         "summary_message": null
+    },
+    {
+        "report_timestamp_utc": "2026-12-26T08:51:42.759584+00:00",
+        "hot_topics": [
+            {
+                "ngram": "christmas eve",
+                "mentions": 19,
+                "change": "NEW"
+            },
+            {
+                "ngram": "merry christmas everyone",
+                "mentions": 16,
+                "change": "NEW"
+            },
+            {
+                "ngram": "merry christmas happy",
+                "mentions": 9,
+                "change": "NEW"
+            },
+            {
+                "ngram": "almost christmas",
+                "mentions": 9,
+                "change": "NEW"
+            },
+            {
+                "ngram": "christmas happy holidays",
+                "mentions": 8,
+                "change": "NEW"
+            },
+            {
+                "ngram": "christmas week",
+                "mentions": 8,
+                "change": "NEW"
+            },
+            {
+                "ngram": "christmas week away",
+                "mentions": 6,
+                "change": "NEW"
+            },
+            {
+                "ngram": "merry xmas",
+                "mentions": 6,
+                "change": "NEW"
+            },
+            {
+                "ngram": "believe guys christmas",
+                "mentions": 5,
+                "change": "NEW"
+            },
+            {
+                "ngram": "almost christmas means",
+                "mentions": 5,
+                "change": "NEW"
+            },
+            {
+                "ngram": "merry christmas eve",
+                "mentions": 5,
+                "change": "NEW"
+            },
+            {
+                "ngram": "feliz navidad",
+                "mentions": 5,
+                "change": "NEW"
+            },
+            {
+                "ngram": "merry transmas happy",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "transmas happy new",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "happy new queer",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "rip anna archive",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "happy christmas eve",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "happy holidays everyone",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "annas",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "avengers",
+                "mentions": 4,
+                "change": "NEW"
+            },
+            {
+                "ngram": "merry christmas",
+                "mentions": 99,
+                "change": "216.6x"
+            },
+            {
+                "ngram": "merry",
+                "mentions": 138,
+                "change": "129.4x"
+            },
+            {
+                "ngram": "anna archive",
+                "mentions": 12,
+                "change": "78.8x"
+            },
+            {
+                "ngram": "happy holidays",
+                "mentions": 28,
+                "change": "61.3x"
+            },
+            {
+                "ngram": "doomsday",
+                "mentions": 9,
+                "change": "29.5x"
+            }
+        ],
+        "sentiment_analysis": {
+            "average_score": 0.08716532416502946,
+            "positive_percent": 37.91748526522593,
+            "negative_percent": 24.590700720366733,
+            "neutral_percent": 37.49181401440733,
+            "most_positive_example": {
+                "text": "MERRY CHRISTMAS!!! HAPPY HOLIDAYS FROM THE HOLIDAYS! let's make this a DARK and wonderful christmas time~",
+                "user": "dessholiday",
+                "score": 0.969
+            },
+            "most_negative_example": {
+                "text": "I'm evil for being envious. I'm evil. I'm evil. I'm evil. I'm evil",
+                "user": "wolfsbane",
+                "score": -0.9779
+            }
+        },
+        "summary_message": null
     }
 ]

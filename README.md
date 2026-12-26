@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-25 20:00 UTC*
+*Last Updated: 2026-12-26 08:51 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.083` 
-- **Distribution**: 37.6% Positive, 37.4% Neutral, 24.9% Negative
+- **Overall Mood Score**: `0.087` 
+- **Distribution**: 37.9% Positive, 37.5% Neutral, 24.6% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `christmas eve` | 19 |
 | 2 | - | `merry christmas everyone` | 16 |
-| 3 | UP 3 | `merry christmas happy` | 9 |
-| 4 | UP 1 | `almost christmas` | 9 |
-| 5 | UP 3 | `christmas happy holidays` | 8 |
-| 6 | DOWN 2 | `christmas week` | 8 |
+| 3 | - | `merry christmas happy` | 9 |
+| 4 | - | `almost christmas` | 9 |
+| 5 | - | `christmas happy holidays` | 8 |
+| 6 | - | `christmas week` | 8 |
 | 7 | - | `christmas week away` | 6 |
-| 8 | UP 1 | `believe guys christmas` | 5 |
-| 9 | UP 3 | `almost christmas means` | 5 |
-| 10 | - | `merry christmas eve` | 5 |
-| 11 | NEW | `feliz navidad` | 5 |
-| 12 | NEW | `merry xmas` | 5 |
-| 13 | DOWN 2 | `rip anna archive` | 4 |
-| 14 | DOWN 1 | `happy christmas eve` | 4 |
-| 15 | DOWN 1 | `holidays everyone` | 4 |
-| 16 | DOWN 1 | `annas` | 4 |
-| 17 | DOWN 1 | `merry christmas` | 83 |
-| 18 | DOWN 1 | `merry` | 115 |
-| 19 | DOWN 1 | `anna archive` | 12 |
-| 20 | DOWN 1 | `happy holidays` | 27 |
-| 21 | DOWN 1 | `doomsday` | 9 |
-| 22 | DOWN 1 | `christmas break` | 4 |
-| 23 | DOWN 1 | `christmas party` | 4 |
-| 24 | NEW | `merry crisis` | 4 |
-| 25 | DOWN 2 | `surrounded` | 4 |
+| 8 | UP 4 | `merry xmas` | 6 |
+| 9 | DOWN 1 | `believe guys christmas` | 5 |
+| 10 | DOWN 1 | `almost christmas means` | 5 |
+| 11 | DOWN 1 | `merry christmas eve` | 5 |
+| 12 | DOWN 1 | `feliz navidad` | 5 |
+| 13 | NEW | `merry transmas happy` | 4 |
+| 14 | NEW | `transmas happy new` | 4 |
+| 15 | NEW | `happy new queer` | 4 |
+| 16 | DOWN 3 | `rip anna archive` | 4 |
+| 17 | DOWN 3 | `happy christmas eve` | 4 |
+| 18 | NEW | `happy holidays everyone` | 4 |
+| 19 | DOWN 3 | `annas` | 4 |
+| 20 | NEW | `avengers` | 4 |
+| 21 | DOWN 4 | `merry christmas` | 99 |
+| 22 | DOWN 4 | `merry` | 138 |
+| 23 | DOWN 4 | `anna archive` | 12 |
+| 24 | DOWN 4 | `happy holidays` | 28 |
+| 25 | DOWN 4 | `doomsday` | 9 |
 
 <!-- END_ANALYSIS_SECTION -->
 
