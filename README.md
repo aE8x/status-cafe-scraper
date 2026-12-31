@@ -8,11 +8,11 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-30 20:51 UTC*
+*Last Updated: 2026-12-31 09:39 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.092` 
-- **Distribution**: 38.6% Positive, 37.3% Neutral, 24.1% Negative
+- **Overall Mood Score**: `0.098` 
+- **Distribution**: 38.8% Positive, 37.5% Neutral, 23.8% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
@@ -25,23 +25,23 @@ This page displays the latest automated trend and sentiment analysis from [statu
 | 6 | - | `christmas happy holidays` | 8 |
 | 7 | - | `christmas week` | 8 |
 | 8 | - | `christmas week away` | 6 |
-| 9 | - | `merry xmas` | 6 |
-| 10 | - | `believe guys christmas` | 5 |
-| 11 | - | `almost christmas means` | 5 |
-| 12 | - | `happy holidays everyone` | 5 |
+| 9 | UP 3 | `happy holidays everyone` | 6 |
+| 10 | DOWN 1 | `merry xmas` | 6 |
+| 11 | DOWN 1 | `believe guys christmas` | 5 |
+| 12 | DOWN 1 | `almost christmas means` | 5 |
 | 13 | - | `merry christmas eve` | 5 |
 | 14 | - | `feliz navidad` | 5 |
-| 15 | UP 3 | `rip anna archive` | 4 |
-| 16 | UP 3 | `happy christmas eve` | 4 |
-| 17 | UP 3 | `annas` | 4 |
-| 18 | UP 3 | `avengers` | 4 |
-| 19 | UP 3 | `hbomberguy` | 4 |
-| 20 | UP 3 | `merry christmas` | 101 |
-| 21 | UP 3 | `merry` | 142 |
-| 22 | UP 3 | `anna archive` | 12 |
-| 23 | NEW | `happy holidays` | 32 |
-| 24 | NEW | `christmas party` | 5 |
-| 25 | NEW | `merry crisis` | 4 |
+| 15 | UP 1 | `happy christmas eve` | 4 |
+| 16 | UP 2 | `avengers` | 4 |
+| 17 | UP 2 | `hbomberguy` | 4 |
+| 18 | UP 2 | `merry christmas` | 101 |
+| 19 | UP 2 | `merry` | 142 |
+| 20 | UP 3 | `happy holidays` | 33 |
+| 21 | NEW | `happy new year` | 5 |
+| 22 | UP 2 | `christmas party` | 5 |
+| 23 | UP 2 | `merry crisis` | 4 |
+| 24 | NEW | `yule` | 4 |
+| 25 | NEW | `eve` | 27 |
 
 <!-- END_ANALYSIS_SECTION -->
 
