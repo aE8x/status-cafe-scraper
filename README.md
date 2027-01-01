@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2026-12-31 21:00 UTC*
+*Last Updated: 2027-01-01 09:58 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.106` 
-- **Distribution**: 39.4% Positive, 37.2% Neutral, 23.4% Negative
+- **Overall Mood Score**: `0.127` (UP)
+- **Distribution**: 41.2% Positive, 36.5% Neutral, 22.3% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `christmas eve` | 21 |
-| 2 | - | `merry christmas everyone` | 16 |
-| 3 | - | `christmas happy` | 12 |
-| 4 | NEW | `happy new years` | 10 |
-| 5 | DOWN 1 | `merry christmas happy` | 9 |
-| 6 | DOWN 1 | `almost christmas` | 9 |
-| 7 | DOWN 1 | `christmas happy holidays` | 8 |
-| 8 | DOWN 1 | `christmas week` | 8 |
-| 9 | DOWN 1 | `christmas week away` | 6 |
-| 10 | DOWN 1 | `happy holidays everyone` | 6 |
-| 11 | DOWN 1 | `merry xmas` | 6 |
-| 12 | DOWN 1 | `believe guys christmas` | 5 |
-| 13 | DOWN 1 | `almost christmas means` | 5 |
-| 14 | DOWN 1 | `merry christmas eve` | 5 |
-| 15 | NEW | `early new year` | 5 |
-| 16 | NEW | `new year eve` | 5 |
-| 17 | DOWN 3 | `feliz navidad` | 5 |
-| 18 | NEW | `nye` | 5 |
-| 19 | DOWN 4 | `happy christmas eve` | 4 |
-| 20 | DOWN 4 | `avengers` | 4 |
-| 21 | DOWN 4 | `hbomberguy` | 4 |
-| 22 | DOWN 4 | `merry christmas` | 101 |
-| 23 | DOWN 2 | `happy new year` | 32 |
-| 24 | DOWN 5 | `merry` | 142 |
-| 25 | NEW | `happy new` | 48 |
+| 2 | UP 2 | `happy new years` | 20 |
+| 3 | DOWN 1 | `merry christmas everyone` | 16 |
+| 4 | DOWN 1 | `christmas happy` | 12 |
+| 5 | NEW | `new year everyone` | 10 |
+| 6 | DOWN 1 | `merry christmas happy` | 9 |
+| 7 | DOWN 1 | `almost christmas` | 9 |
+| 8 | DOWN 1 | `christmas happy holidays` | 8 |
+| 9 | UP 1 | `happy holidays everyone` | 6 |
+| 10 | UP 6 | `new year eve` | 6 |
+| 11 | - | `merry xmas` | 6 |
+| 12 | UP 1 | `almost christmas means` | 5 |
+| 13 | UP 1 | `merry christmas eve` | 5 |
+| 14 | UP 1 | `early new year` | 5 |
+| 15 | UP 2 | `feliz navidad` | 5 |
+| 16 | UP 2 | `nye` | 5 |
+| 17 | UP 2 | `happy christmas eve` | 4 |
+| 18 | NEW | `new year guys` | 4 |
+| 19 | NEW | `feliz nuevo` | 4 |
+| 20 | UP 1 | `hbomberguy` | 4 |
+| 21 | UP 2 | `happy new year` | 93 |
+| 22 | - | `merry christmas` | 101 |
+| 23 | UP 2 | `happy new` | 126 |
+| 24 | - | `merry` | 142 |
+| 25 | NEW | `new year` | 139 |
 
 <!-- END_ANALYSIS_SECTION -->
 
