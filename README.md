@@ -8,40 +8,40 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2027-01-02 09:24 UTC*
+*Last Updated: 2027-01-02 19:35 UTC*
 
 ### Sentiment Analysis
 - **Overall Mood Score**: `0.145` 
-- **Distribution**: 42.9% Positive, 35.9% Neutral, 21.2% Negative
+- **Distribution**: 43.0% Positive, 35.5% Neutral, 21.4% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
 | 1 | - | `happy new years` | 23 |
 | 2 | - | `christmas eve` | 21 |
-| 3 | - | `merry christmas everyone` | 16 |
-| 4 | - | `new year everyone` | 12 |
-| 5 | - | `christmas happy` | 12 |
-| 6 | - | `merry christmas happy` | 9 |
-| 7 | - | `almost christmas` | 9 |
-| 8 | - | `christmas happy holidays` | 8 |
-| 9 | - | `happy holidays everyone` | 6 |
-| 10 | - | `new year eve` | 6 |
-| 11 | - | `merry xmas` | 6 |
-| 12 | - | `almost christmas means` | 5 |
-| 13 | - | `merry christmas eve` | 5 |
-| 14 | - | `early new year` | 5 |
-| 15 | - | `feliz navidad` | 5 |
-| 16 | - | `year better` | 5 |
-| 17 | - | `nye` | 5 |
-| 18 | - | `happy christmas eve` | 4 |
-| 19 | NEW | `new year year` | 4 |
-| 20 | DOWN 1 | `new year guys` | 4 |
-| 21 | DOWN 1 | `feliz nuevo` | 4 |
-| 22 | DOWN 1 | `hbomberguy` | 4 |
-| 23 | DOWN 1 | `happy new year` | 164 |
-| 24 | DOWN 1 | `merry christmas` | 101 |
-| 25 | - | `new year` | 228 |
+| 3 | UP 1 | `new year everyone` | 12 |
+| 4 | UP 1 | `christmas happy` | 12 |
+| 5 | UP 1 | `merry christmas happy` | 9 |
+| 6 | UP 1 | `almost christmas` | 9 |
+| 7 | UP 1 | `christmas happy holidays` | 8 |
+| 8 | UP 1 | `happy holidays everyone` | 6 |
+| 9 | UP 1 | `new year eve` | 6 |
+| 10 | UP 1 | `merry xmas` | 6 |
+| 11 | UP 1 | `almost christmas means` | 5 |
+| 12 | UP 1 | `merry christmas eve` | 5 |
+| 13 | UP 1 | `early new year` | 5 |
+| 14 | UP 1 | `feliz navidad` | 5 |
+| 15 | UP 1 | `year better` | 5 |
+| 16 | UP 1 | `nye` | 5 |
+| 17 | UP 1 | `happy christmas eve` | 4 |
+| 18 | UP 1 | `new year year` | 4 |
+| 19 | UP 1 | `new year guys` | 4 |
+| 20 | NEW | `year hope` | 4 |
+| 21 | - | `feliz nuevo` | 4 |
+| 22 | - | `hbomberguy` | 4 |
+| 23 | - | `happy new year` | 165 |
+| 24 | NEW | `happy new` | 207 |
+| 25 | DOWN 1 | `merry christmas` | 100 |
 
 <!-- END_ANALYSIS_SECTION -->
 
