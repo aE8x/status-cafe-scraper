@@ -8,20 +8,20 @@ This page displays the latest automated trend and sentiment analysis from [statu
 
 <!-- START_ANALYSIS_SECTION -->
 
-*Last Updated: 2027-01-01 21:26 UTC*
+*Last Updated: 2027-01-02 09:24 UTC*
 
 ### Sentiment Analysis
-- **Overall Mood Score**: `0.141` (UP)
-- **Distribution**: 42.7% Positive, 35.8% Neutral, 21.5% Negative
+- **Overall Mood Score**: `0.145` 
+- **Distribution**: 42.9% Positive, 35.9% Neutral, 21.2% Negative
 
 ### Hot Topics
 | Rank | Change | Topic | Mentions |
 |:----:|:-------|:------|:--------:|
-| 1 | UP 1 | `happy new years` | 23 |
-| 2 | DOWN 1 | `christmas eve` | 21 |
+| 1 | - | `happy new years` | 23 |
+| 2 | - | `christmas eve` | 21 |
 | 3 | - | `merry christmas everyone` | 16 |
-| 4 | UP 1 | `new year everyone` | 12 |
-| 5 | DOWN 1 | `christmas happy` | 12 |
+| 4 | - | `new year everyone` | 12 |
+| 5 | - | `christmas happy` | 12 |
 | 6 | - | `merry christmas happy` | 9 |
 | 7 | - | `almost christmas` | 9 |
 | 8 | - | `christmas happy holidays` | 8 |
@@ -32,16 +32,16 @@ This page displays the latest automated trend and sentiment analysis from [statu
 | 13 | - | `merry christmas eve` | 5 |
 | 14 | - | `early new year` | 5 |
 | 15 | - | `feliz navidad` | 5 |
-| 16 | NEW | `year better` | 5 |
-| 17 | DOWN 1 | `nye` | 5 |
-| 18 | DOWN 1 | `happy christmas eve` | 4 |
-| 19 | DOWN 1 | `new year guys` | 4 |
-| 20 | DOWN 1 | `feliz nuevo` | 4 |
-| 21 | DOWN 1 | `hbomberguy` | 4 |
-| 22 | DOWN 1 | `happy new year` | 150 |
-| 23 | DOWN 1 | `merry christmas` | 101 |
-| 24 | DOWN 1 | `happy new` | 189 |
-| 25 | - | `new year` | 204 |
+| 16 | - | `year better` | 5 |
+| 17 | - | `nye` | 5 |
+| 18 | - | `happy christmas eve` | 4 |
+| 19 | NEW | `new year year` | 4 |
+| 20 | DOWN 1 | `new year guys` | 4 |
+| 21 | DOWN 1 | `feliz nuevo` | 4 |
+| 22 | DOWN 1 | `hbomberguy` | 4 |
+| 23 | DOWN 1 | `happy new year` | 164 |
+| 24 | DOWN 1 | `merry christmas` | 101 |
+| 25 | - | `new year` | 228 |
 
 <!-- END_ANALYSIS_SECTION -->
 
